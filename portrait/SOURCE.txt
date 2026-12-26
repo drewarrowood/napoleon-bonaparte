@@ -1,0 +1,7 @@
+Persona: Napoleon Bonaparte
+Primary portrait: portrait/avatar.jpg
+Format: Static JPEG (jpg)
+Animated: false
+Bytes: 145529
+SHA-256: 1923641cb39cb8ab941737a405429f62cf4c0d9995599d6cb3a59f97a8569da1
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

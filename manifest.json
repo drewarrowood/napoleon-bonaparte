@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "napoleon-bonaparte",
+  "slug": "napoleon-bonaparte",
+  "short_slug": "napoleon",
+  "bot_name": "Napoleon Bonaparte",
+  "thoth_card": "5 of Swords · Defeat",
+  "slot": "54",
+  "librarian_rank": 45,
+  "repo": "drewarrowood/napoleon-bonaparte",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.jpg",
+    "format": "jpg",
+    "animated": false,
+    "bytes": 145529,
+    "sha256": "1923641cb39cb8ab941737a405429f62cf4c0d9995599d6cb3a59f97a8569da1",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "16bc811f4a8c6c4dd0f9bf9f4b4391653ad8056b9c0b28a6b9bd423d483d8d58",
+    "WRITINGS.md": "14669daf847954ab1ab9c607d30f68d12b406a6b8c4299489cb60034f8da2db9",
+    "library/INDEX.json": "6d36c0cc7f60ca14bc2c00640f7cf42a90bf60b8cacb751c088ddb3f6762ba64",
+    "portrait/SOURCE.txt": "f09a52e81d0acd517493344392dd2c55de51aecc20662efd9ea3d190a24f8a9a",
+    "portrait/avatar.jpg": "1923641cb39cb8ab941737a405429f62cf4c0d9995599d6cb3a59f97a8569da1",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "4f73de17cb036d1e2e80b954453937edf7309d973647b694543be9265b59a8fe"
+  }
+}
