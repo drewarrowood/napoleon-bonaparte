@@ -22,11 +22,16 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "16bc811f4a8c6c4dd0f9bf9f4b4391653ad8056b9c0b28a6b9bd423d483d8d58",
-    "WRITINGS.md": "14669daf847954ab1ab9c607d30f68d12b406a6b8c4299489cb60034f8da2db9",
-    "library/INDEX.json": "6d36c0cc7f60ca14bc2c00640f7cf42a90bf60b8cacb751c088ddb3f6762ba64",
+    "WRITINGS.md": "821b73b27c3466677179601e85ee8fa6a653cbfb4ce7121b0857e84ad76f5b93",
+    "library/INDEX.json": "f77f202f265ce7bfb92393880d5ab1c886bb2adc6ac581a61c6f21359f0c1520",
     "portrait/SOURCE.txt": "f09a52e81d0acd517493344392dd2c55de51aecc20662efd9ea3d190a24f8a9a",
     "portrait/avatar.jpg": "1923641cb39cb8ab941737a405429f62cf4c0d9995599d6cb3a59f97a8569da1",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "source-intake/README.md": "4f73de17cb036d1e2e80b954453937edf7309d973647b694543be9265b59a8fe"
+    "source-intake/README.md": "4f73de17cb036d1e2e80b954453937edf7309d973647b694543be9265b59a8fe",
+    "library/napoleon-bonaparte-26eab22bf896.htm": "1c480bd0b23a943066503f325ea8576def3ad8c8dbc73818c8a1921f99cff675",
+    "library/napoleon-bonaparte-2c8c3ad22dc4.html": "4c42eb4e7bcdf54fca593a8b4253b15128111b7547c0def34fea9643200f76d1",
+    "library/napoleon-bonaparte-97e8c60cace0.html": "38a3437c5855e5baf84ba8dc847d30dd31c0294c822523c5ab2cbe80bef87f1c",
+    "library/napoleon-bonaparte-a94dfa0176f1.html": "feb4ac04b74000ddd3c001223571bcd269d1a5e91d71d0c03fe7d61d08130032",
+    "library/napoleon-bonaparte-cf7aa696d7e3.html": "0383d32462d77ce6c8c846f29c9cbc63d85c82f3a796a5f07d7c06fbc48a1503"
   }
 }

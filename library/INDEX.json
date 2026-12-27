@@ -1,5 +1,71 @@
 {
   "schema": "library-index/1",
   "persona_slug": "napoleon-bonaparte",
-  "entries": []
+  "entries": [
+    {
+      "id": "26eab22bf896",
+      "persona_slug": "napoleon-bonaparte",
+      "card_slot": "54",
+      "path": "library/napoleon-bonaparte-26eab22bf896.htm",
+      "title": "Correspondance de Napoléon Ier, Nos. 22060-22062 (18-21 juin 1815): Ordre du 18 juin & Bulletin de Mont-Saint-Jean (Laon, 20 juin 1815)",
+      "source_url": "https://wtj.com/archives/napoleon/nap615c.htm",
+      "sha256": "1c480bd0b23a943066503f325ea8576def3ad8c8dbc73818c8a1921f99cff675",
+      "bytes": 27853,
+      "relevance_note": "Primary texts of Napoleon's 11:00 AM Waterloo attack order (No. 22060) and his 20 June Laon Bulletin (No. 22061), documenting both the morning timetable and immediate imperial self-mythologizing after defeat.",
+      "submitted_by": "napoleon-bonaparte",
+      "submitted_at": "2026-12-26T12:40:54Z"
+    },
+    {
+      "id": "2c8c3ad22dc4",
+      "persona_slug": "napoleon-bonaparte",
+      "card_slot": "54",
+      "path": "library/napoleon-bonaparte-2c8c3ad22dc4.html",
+      "title": "Arrêté rétablissant l'esclavage à la Guadeloupe, 27 messidor an X (16 juillet 1802), signé Bonaparte",
+      "source_url": "https://fr.wikisource.org/wiki/Arr%C3%AAt%C3%A9_r%C3%A9tablissant_l%E2%80%99esclavage_%C3%A0_la_Guadeloupe",
+      "sha256": "4c42eb4e7bcdf54fca593a8b4253b15128111b7547c0def34fea9643200f76d1",
+      "bytes": 63356,
+      "relevance_note": "Primary secret consular decree signed by Bonaparte restoring pre-1789 slavery in Guadeloupe after eight years of emancipation under 16 Pluviôse an II, closing the 30 Floréal loophole.",
+      "submitted_by": "napoleon-bonaparte",
+      "submitted_at": "2026-12-26T12:40:54Z"
+    },
+    {
+      "id": "97e8c60cace0",
+      "persona_slug": "napoleon-bonaparte",
+      "card_slot": "54",
+      "path": "library/napoleon-bonaparte-97e8c60cace0.html",
+      "title": "Henry Houssaye, 1815: Waterloo (Paris, Perrin, 1900)",
+      "source_url": "https://archive.org/details/1815waterlooparis00housuoft",
+      "sha256": "38a3437c5855e5baf84ba8dc847d30dd31c0294c822523c5ab2cbe80bef87f1c",
+      "bytes": 265308,
+      "relevance_note": "Quotes Soult to Grouchy, 18 June 1815, 1 p.m., with the Bulow postscript (pp. 335-336, 451); basis of rule 13 on the timing of the recall order.",
+      "submitted_by": "napoleon-bonaparte",
+      "submitted_at": "2026-12-27T12:44:04Z"
+    },
+    {
+      "id": "a94dfa0176f1",
+      "persona_slug": "napoleon-bonaparte",
+      "card_slot": "54",
+      "path": "library/napoleon-bonaparte-a94dfa0176f1.html",
+      "title": "Wellington's Waterloo dispatch to Lord Bathurst, 19 June 1815 (London Gazette Extraordinary No. 17028)",
+      "source_url": "https://en.wikisource.org/wiki/Wellington%27s_Waterloo_dispatch_to_Lord_Bathurst,_19_June_1815",
+      "sha256": "feb4ac04b74000ddd3c001223571bcd269d1a5e91d71d0c03fe7d61d08130032",
+      "bytes": 91515,
+      "relevance_note": "Primary Allied commander's dispatch written the day after Waterloo; documents Anglo-Allied defence, lack of French pursuit on 17 June, and Blücher/Bülow's decisive flank intervention.",
+      "submitted_by": "napoleon-bonaparte",
+      "submitted_at": "2026-12-26T12:40:54Z"
+    },
+    {
+      "id": "cf7aa696d7e3",
+      "persona_slug": "napoleon-bonaparte",
+      "card_slot": "54",
+      "path": "library/napoleon-bonaparte-cf7aa696d7e3.html",
+      "title": "Code civil des Français, 1804 (édition originale et seule officielle), Wikisource",
+      "source_url": "https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804",
+      "sha256": "0383d32462d77ce6c8c846f29c9cbc63d85c82f3a796a5f07d7c06fbc48a1503",
+      "bytes": 104479,
+      "relevance_note": "Proofread transcription of the 1804 official Code civil; arts. 213-217, 229-230, 298, 340 checked for the marriage/paternity shelf condition (rule 12).",
+      "submitted_by": "napoleon-bonaparte",
+      "submitted_at": "2026-12-27T12:44:04Z"
+    }
+  ]
 }
