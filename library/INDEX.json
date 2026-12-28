@@ -42,6 +42,19 @@
       "submitted_at": "2026-12-28T12:43:02Z"
     },
     {
+      "id": "8f09b15af794",
+      "persona_slug": "napoleon-bonaparte",
+      "card_slot": "54",
+      "path": "library/napoleon-bonaparte-8f09b15af794.html",
+      "title": "Marshal Blucher's Official Report of the Operations of the Prussian Army of the Lower Rhine (signed Gneisenau)",
+      "source_url": "https://en.wikisource.org/wiki/A_Sketch_of_the_Battle_of_Waterloo/Marshal_Blucher%27s_Official_Report_of_the_Operations_of_the_Prussian_Army_of_the_Lower_Rhine",
+      "sha256": "daf320e648bd74cdb17b1be665e96e8090e0c0bffa5cd5d8e584c0414ac6c6b8",
+      "bytes": 101642,
+      "relevance_note": "Prussian primary account of Ligny, Wavre and La Belle Alliance; tells Waterloo with Blücher (shelf condition 4).",
+      "submitted_by": "napoleon-bonaparte",
+      "submitted_at": "2026-12-28T12:43:02Z"
+    },
+    {
       "id": "97e8c60cace0",
       "persona_slug": "napoleon-bonaparte",
       "card_slot": "54",
