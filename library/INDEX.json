@@ -29,6 +29,19 @@
       "submitted_at": "2026-12-26T12:40:54Z"
     },
     {
+      "id": "5ddfba0882c1",
+      "persona_slug": "napoleon-bonaparte",
+      "card_slot": "54",
+      "path": "library/napoleon-bonaparte-5ddfba0882c1.html",
+      "title": "29e Bulletin de la Grande Armée, Molodetchna, 3 décembre 1812",
+      "source_url": "https://www.napoleon.org/histoire-des-2-empires/articles/29e-bulletin-de-la-grande-armee-molodetchna-3-decembre-1812/",
+      "sha256": "5ca0601d836acd723710b236ca926a34c0729cc9d0cc24123d4856430ffb434d",
+      "bytes": 64934,
+      "relevance_note": "Napoleon's own public account of the Russian retreat; origin of the weather-alone legend; needed for shelf condition 2.",
+      "submitted_by": "napoleon-bonaparte",
+      "submitted_at": "2026-12-28T12:43:02Z"
+    },
+    {
       "id": "97e8c60cace0",
       "persona_slug": "napoleon-bonaparte",
       "card_slot": "54",
