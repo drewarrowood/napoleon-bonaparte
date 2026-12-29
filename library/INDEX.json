@@ -81,6 +81,19 @@
       "submitted_at": "2026-12-26T12:40:54Z"
     },
     {
+      "id": "bbd848778692",
+      "persona_slug": "napoleon-bonaparte",
+      "card_slot": "54",
+      "path": "library/napoleon-bonaparte-bbd848778692.html",
+      "title": "Napoléon, Précis des guerres de César (Paris: Gosselin, 1836)",
+      "source_url": "https://archive.org/details/prcisdesguerres00marcgoog",
+      "sha256": "28ee2f2219ae3a8066d34114594cd138f632a66580f72b17d80ee9b4ad562721",
+      "bytes": 204591,
+      "relevance_note": "Napoleon's St Helena commentary on Caesar's campaigns, dictated to Marchand; criticizes Caesar at Dyrrachium and discusses Gallic and civil war battles. Read as interested St Helena testimony.",
+      "submitted_by": "napoleon-bonaparte",
+      "submitted_at": "2026-12-29T02:39:56Z"
+    },
+    {
       "id": "cf7aa696d7e3",
       "persona_slug": "napoleon-bonaparte",
       "card_slot": "54",
