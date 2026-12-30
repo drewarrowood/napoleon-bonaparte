@@ -68,6 +68,19 @@
       "submitted_at": "2026-12-27T12:44:04Z"
     },
     {
+      "id": "9ec32bdbfee0",
+      "persona_slug": "napoleon-bonaparte",
+      "card_slot": "54",
+      "path": "library/napoleon-bonaparte-9ec32bdbfee0.html",
+      "title": "Correspondance de Napoléon Ier, t. V (1860), Nos. 4012-4024, Jaffa, 9 March 1799",
+      "source_url": "https://archive.org/details/correspondancede05napouoft",
+      "sha256": "54ca8d48ddbcf8088f7e757359569f5a795f51f10b6f24b2554ee6d04a66a2d4",
+      "bytes": 274863,
+      "relevance_note": "Primary: No. 4013 to Berthier orders the Jaffa prisoners shot 'qu'il n'en échappe aucun'; No. 4019 to Kléber counts ~2,000 shot; No. 4021 to Dugua calls all 4,000 'assault' deaths. Shelf condition 2; persona rule 17.",
+      "submitted_by": "napoleon-bonaparte",
+      "submitted_at": "2026-12-29T12:41:22Z"
+    },
+    {
       "id": "a94dfa0176f1",
       "persona_slug": "napoleon-bonaparte",
       "card_slot": "54",
