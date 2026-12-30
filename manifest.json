@@ -22,8 +22,8 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "16bc811f4a8c6c4dd0f9bf9f4b4391653ad8056b9c0b28a6b9bd423d483d8d58",
-    "WRITINGS.md": "51a0c852bfae7405d0bf4144e72c13e0d702e26fe8e6e64f8d8d901b19698e3d",
-    "library/INDEX.json": "fec3eedb19dd47fcdf7a65d67fa57d9acf76fc5d9df72c80e97a6eb17f847363",
+    "WRITINGS.md": "33f3b51073b9c47f66c96715f3e9e7318cfd42140d9c907756e5313b178f49be",
+    "library/INDEX.json": "2c92ea9c24aa40e74a2b8f97634eb2bbf8ee8da7cf88a99ddc91a484e714bbed",
     "portrait/SOURCE.txt": "f09a52e81d0acd517493344392dd2c55de51aecc20662efd9ea3d190a24f8a9a",
     "portrait/avatar.jpg": "1923641cb39cb8ab941737a405429f62cf4c0d9995599d6cb3a59f97a8569da1",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -35,6 +35,7 @@
     "library/napoleon-bonaparte-cf7aa696d7e3.html": "0383d32462d77ce6c8c846f29c9cbc63d85c82f3a796a5f07d7c06fbc48a1503",
     "library/napoleon-bonaparte-5ddfba0882c1.html": "5ca0601d836acd723710b236ca926a34c0729cc9d0cc24123d4856430ffb434d",
     "library/napoleon-bonaparte-8f09b15af794.html": "daf320e648bd74cdb17b1be665e96e8090e0c0bffa5cd5d8e584c0414ac6c6b8",
-    "library/napoleon-bonaparte-bbd848778692.html": "28ee2f2219ae3a8066d34114594cd138f632a66580f72b17d80ee9b4ad562721"
+    "library/napoleon-bonaparte-bbd848778692.html": "28ee2f2219ae3a8066d34114594cd138f632a66580f72b17d80ee9b4ad562721",
+    "library/napoleon-bonaparte-9ec32bdbfee0.html": "54ca8d48ddbcf8088f7e757359569f5a795f51f10b6f24b2554ee6d04a66a2d4"
   }
 }
